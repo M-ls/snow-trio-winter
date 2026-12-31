@@ -52,3 +52,12 @@ snow-trio-winter/
   node ./live-hook.cjs reset
   ```
 - 停用或卸载：在 **Settings > Appearance > Preset** 切回默认主题，并在 Antigravity 插件页禁用或卸载 `snow-trio-winter`，按需删除 `~/.snow-trio-winter-live/`。
+
+## 协作名单与甩锅声明
+
+- **主题架构、水彩长凳绘制与 60 秒纯 CSS 剧场实现**：Antigravity（Gemini）
+- **前端状态边界审查修复 & 热重载热切脑洞**：隔壁 GPT / OpenAI Codex
+- **创意拍板与实拍验收**：`M-ls`（Linsey）
+
+> ⚠️ **免责声明**：本仓库所有 SVG、钩子脚本与热重载整活均由上述两位 AI 协同完成，**出 Bug 请直接找她俩修，别找仓库主人**。
+
