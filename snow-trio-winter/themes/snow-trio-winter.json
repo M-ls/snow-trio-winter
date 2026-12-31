@@ -1,0 +1,62 @@
+{
+  "id": "snow-trio-winter",
+  "label": "Snow Trio Winter",
+  "mode": "light",
+  "seeds": {
+    "background": "#fffefa",
+    "foreground": "#342957",
+    "primary": "#5945ac",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#4c3896",
+    "sidebar": "#f7f5ff",
+    "sidebarStrong": "#eee9ff",
+    "card": "#ffffff",
+    "cardStrong": "#fcf9ff",
+    "homeGlow": "#f2dff699",
+    "border": "#d4c8eb88",
+    "borderStrong": "#a496cfcc",
+    "cardBorder": "#dfd2ef99",
+    "cardBorderStrong": "#b19fd8cc",
+    "link": "#325dc2",
+    "success": "#1f7a5c",
+    "warning": "#9a5b08",
+    "error": "#b83254"
+  },
+  "syntax": {
+    "comment": "#6e6593",
+    "punctuation": "#5c5285",
+    "property": "#325dc2",
+    "deleted": "#b83254",
+    "inserted": "#1f7a5c",
+    "tag": "#5945ac",
+    "constant": "#7d3cb5",
+    "number": "#964688",
+    "string": "#217263",
+    "attrName": "#4b3ea4",
+    "builtin": "#2c61b5",
+    "operator": "#6945a8",
+    "variable": "#342957",
+    "attrValue": "#217263",
+    "keyword": "#6b34b6",
+    "function": "#2d5bb8",
+    "className": "#86437f",
+    "regex": "#9a5210"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
