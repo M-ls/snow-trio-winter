@@ -1,0 +1,19 @@
+{
+  "snow-trio-winter-live": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./live-hook.cjs start",
+        "timeout": 4
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./live-hook.cjs stop",
+        "timeout": 4
+      }
+    ]
+  }
+}
